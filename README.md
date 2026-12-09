@@ -2,6 +2,8 @@
 
 ParkNote remembers where you parked - even underground. Android 8+ (minSdk 26).
 
+[Official project page](https://stanleyll0yd.github.io/en/apps/parknote/)
+
 - Single active parking record, no history, accounts, ads, analytics, telemetry, or network permission.
 - Offline parking details: floor (`-2`, `0`, `P1`), sector, space, landmark, and two optional private photos.
 - Optional one-shot location via Android 17 Location Button, with the library's Android 8-16 permission fallback.
